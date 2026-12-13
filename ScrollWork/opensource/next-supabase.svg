@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#09090b"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="supa" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3ecf8e"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="600" cy="240" r="140" fill="#3ecf8e" opacity="0.1"/>
+  <circle cx="535" cy="230" r="64" fill="#18181b" stroke="#ffffff" stroke-width="4"/>
+  <text x="535" y="248" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="54" font-weight="800">N</text>
+  <path d="M668 176 L628 242 H666 L652 296 L696 226 H658 Z" fill="url(#supa)"/>
+  <text x="600" y="385" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="54" font-weight="700">Next + Supabase</text>
+  <text x="600" y="438" text-anchor="middle" fill="#a1a1aa" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="24">Full-Stack Starter Template</text>
+</svg>

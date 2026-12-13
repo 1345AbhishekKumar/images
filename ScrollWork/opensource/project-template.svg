@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g stroke="#334155" stroke-width="1" opacity="0.45">
+    <path d="M0 157.5 H1200 M0 315 H1200 M0 472.5 H1200"/>
+    <path d="M300 0 V630 M600 0 V630 M900 0 V630"/>
+  </g>
+  <rect x="460" y="135" width="280" height="190" rx="18" fill="#0b1220" stroke="url(#accent)" stroke-width="3"/>
+  <circle cx="492" cy="164" r="7" fill="#f87171"/>
+  <circle cx="516" cy="164" r="7" fill="#fbbf24"/>
+  <circle cx="540" cy="164" r="7" fill="#34d399"/>
+  <rect x="492" y="198" width="110" height="12" rx="6" fill="#38bdf8" opacity="0.85"/>
+  <rect x="492" y="226" width="190" height="10" rx="5" fill="#64748b" opacity="0.7"/>
+  <rect x="492" y="250" width="150" height="10" rx="5" fill="#64748b" opacity="0.5"/>
+  <rect x="492" y="274" width="210" height="10" rx="5" fill="#818cf8" opacity="0.7"/>
+  <text x="600" y="405" text-anchor="middle" fill="#f8fafc" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="52" font-weight="700">Project Template</text>
+  <text x="600" y="455" text-anchor="middle" fill="#94a3b8" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="24">Python &amp; AI Engineering Structure</text>
+</svg>
